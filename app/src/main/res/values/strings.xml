@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dolphy:R</string>
+    <string name="icon_default">Dolphy:R</string>
+    <string name="icon_gta6">Dolphy:R Neon</string>
+    <string name="icon_retro">Dolphy:R Retro</string>
+    <string name="icon_minimal">Dolphy:R Minimal</string>
+</resources>

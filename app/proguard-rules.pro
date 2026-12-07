@@ -1,0 +1,3 @@
+-keep class com.dolphy.reborn.plugins.** { *; }
+-keep class org.mozilla.javascript.** { *; }
+-dontwarn org.mozilla.javascript.**
