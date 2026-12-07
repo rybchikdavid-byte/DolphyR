@@ -155,8 +155,7 @@ class PluginEngine(
             rhino.optimizationLevel = -1
             rhino.languageVersion = RhinoContext.VERSION_ES6
             val scope = rhino.initSafeStandardObjects()
-            val api = ScriptableObject()
-            api.setPrototype(ScriptableObject.getObjectPrototype(scope))
+            val api = rhino.newObject(scope) as ScriptableObject
             api.defineProperty("version", "1.0.0", ScriptableObject.READONLY)
             api.defineProperty("setAccent", fn("setAccent") { args ->
                 parseColour(args?.getOrNull(0))?.let { builder.accent = it }
